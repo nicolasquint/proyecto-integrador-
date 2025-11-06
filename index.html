@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Integrador - Etapa 2</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Sabor argentino</div>
+    <nav>
+      <a href="#/" data-link>Home</a>
+      <a href="#/alta" data-link>Alta</a>
+      <a href="#/contacto" data-link>Contacto</a>
+      <button id="cart-btn" aria-label="Carrito">Carrito (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    
+  </main>
+
+  <footer class="site-footer">
+    Proyecto Integrador - Etapa 2
+  </footer>
+
+  
+  <div id="cart-modal" class="modal hidden" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-content" role="document" aria-labelledby="cart-title">
+      <button class="modal-close" data-close>&times;</button>
+      <h2 id="cart-title">Tu Carrito</h2>
+      <div id="cart-items"></div>
+      <div class="cart-actions">
+        <div id="cart-total">Total: $0</div>
+        <button id="checkout-btn">Enviar pedido (mockapi)</button>
+        <button id="clear-cart-btn" class="danger">Vaciar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>
